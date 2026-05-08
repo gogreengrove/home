@@ -1,0 +1,642 @@
+{
+  "categories": [
+    { "id": "salads", "label": "Salads", "icon": "🥗" },
+    { "id": "starters", "label": "Starters", "icon": "🍱" },
+    { "id": "soups", "label": "Soups", "icon": "🍜" },
+    { "id": "mains", "label": "Main Course", "icon": "🍛" },
+    { "id": "beverages", "label": "Beverages", "icon": "🥤" },
+    { "id": "desserts", "label": "Desserts", "icon": "🍮" }
+  ],
+  "items": [
+    {
+      "id": "sal-001",
+      "name": "Channa Salad",
+      "description": "A hearty mix of boiled chickpeas with fresh herbs, lemon dressing, and crunchy vegetables.",
+      "price": 180,
+      "category": "salads",
+      "image": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=400&q=80",
+      "tags": ["protein-rich", "vegan"]
+    },
+    {
+      "id": "sal-002",
+      "name": "Caesar's Salad",
+      "description": "Crisp romaine, house-made Caesar dressing, croutons, and a sprinkle of parmesan.",
+      "price": 220,
+      "category": "salads",
+      "image": "https://images.unsplash.com/photo-1546793665-c74683f339c1?w=400&q=80",
+      "tags": ["classic"]
+    },
+    {
+      "id": "sal-003",
+      "name": "Mexican Salad (Regular)",
+      "description": "Black beans, corn, jalapeños, tomato, and avocado with a zesty lime dressing.",
+      "price": 210,
+      "category": "salads",
+      "image": "https://images.unsplash.com/photo-1607532941433-304659e8198a?w=400&q=80",
+      "tags": ["spicy"]
+    },
+    {
+      "id": "sal-004",
+      "name": "Mexican Salad (Premium)",
+      "description": "Our deluxe Mexican salad with extra avocado, grilled paneer, and chipotle dressing.",
+      "price": 290,
+      "category": "salads",
+      "image": "https://images.unsplash.com/photo-1607532941433-304659e8198a?w=400&q=80",
+      "tags": ["spicy", "premium"]
+    },
+    {
+      "id": "sal-005",
+      "name": "Sprout Salad (Regular)",
+      "description": "A refreshing mix of sprouted lentils and moong with lemon, chaat masala, and fresh herbs.",
+      "price": 160,
+      "category": "salads",
+      "image": "https://images.unsplash.com/photo-1540420773420-3366772f4999?w=400&q=80",
+      "tags": ["protein-rich", "vegan"]
+    },
+    {
+      "id": "sal-006",
+      "name": "Sprout Salad (Premium)",
+      "description": "Elevated sprout salad with pomegranate, walnuts, microgreens, and a tahini drizzle.",
+      "price": 230,
+      "category": "salads",
+      "image": "https://images.unsplash.com/photo-1540420773420-3366772f4999?w=400&q=80",
+      "tags": ["protein-rich", "premium"]
+    },
+    {
+      "id": "sal-007",
+      "name": "Honey Leafy Garlic Paneer",
+      "description": "Sautéed paneer on a bed of mixed greens with a warm honey-garlic dressing.",
+      "price": 270,
+      "category": "salads",
+      "image": "https://images.unsplash.com/photo-1563379091339-03b21ab4a4f8?w=400&q=80",
+      "tags": ["warm", "paneer"]
+    },
+    {
+      "id": "sal-008",
+      "name": "Tikki Shikki Sangam",
+      "description": "A fusion salad with aloo tikki, chutney, chickpeas, and a tangy tamarind drizzle.",
+      "price": 240,
+      "category": "salads",
+      "image": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=400&q=80",
+      "tags": ["fusion", "spicy"]
+    },
+    {
+      "id": "sal-009",
+      "name": "Roasted Pumpkin & Beetroot Feta Salad",
+      "description": "Caramelised pumpkin and roasted beetroot with creamy feta, pumpkin seeds, and balsamic.",
+      "price": 260,
+      "category": "salads",
+      "image": "https://images.unsplash.com/photo-1505576399279-565b52d4ac71?w=400&q=80",
+      "tags": ["roasted", "gourmet"]
+    },
+    {
+      "id": "sal-010",
+      "name": "Rainbow Salad",
+      "description": "A vibrant bowl of colourful vegetables, quinoa, and a zesty lemon-herb vinaigrette.",
+      "price": 250,
+      "category": "salads",
+      "image": "https://images.unsplash.com/photo-1611689342806-0863700ce1e4?w=400&q=80",
+      "tags": ["vegan", "colorful"]
+    },
+    {
+      "id": "sal-011",
+      "name": "Thai Salad",
+      "description": "Crunchy veggies and noodles with a creamy peanut butter dressing and fresh coriander.",
+      "price": 255,
+      "category": "salads",
+      "image": "https://images.unsplash.com/photo-1559925393-8be0ec4767c8?w=400&q=80",
+      "tags": ["thai", "peanut"]
+    },
+    {
+      "id": "sal-012",
+      "name": "Tom Yum Salad",
+      "description": "Raw papaya with a sweet and spicy Tom Yum sauce, lime, and fresh herbs.",
+      "price": 245,
+      "category": "salads",
+      "image": "https://images.unsplash.com/photo-1561043433-aaf687c4cf04?w=400&q=80",
+      "tags": ["thai", "spicy", "raw"]
+    },
+    {
+      "id": "sal-013",
+      "name": "Channa Dal Salad",
+      "description": "Warm channa dal salad with a fragrant tamarind and curry leaves tempering.",
+      "price": 190,
+      "category": "salads",
+      "image": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=400&q=80",
+      "tags": ["warm", "protein-rich", "indian"]
+    },
+    {
+      "id": "sal-014",
+      "name": "Winter Oasis Bowl",
+      "description": "Asian guava, orange, and apple salad with chaat masala, mint, and a citrus drizzle.",
+      "price": 220,
+      "category": "salads",
+      "image": "https://images.unsplash.com/photo-1574226516831-e1dff420e562?w=400&q=80",
+      "tags": ["seasonal", "fruity", "light"]
+    },
+    {
+      "id": "str-001",
+      "name": "Spring Rolls — Spinach, Corn & Cream Cheese",
+      "description": "Crispy rolls stuffed with creamy spinach, sweet corn, and smooth cream cheese.",
+      "price": 200,
+      "category": "starters",
+      "image": "https://images.unsplash.com/photo-1548869206-93b036288d7b?w=400&q=80",
+      "tags": ["crispy", "cheese"]
+    },
+    {
+      "id": "str-002",
+      "name": "Spring Rolls — Asian Style",
+      "description": "Crispy rolls packed with stir-fried Asian vegetables, glass noodles, and hoisin sauce.",
+      "price": 190,
+      "category": "starters",
+      "image": "https://images.unsplash.com/photo-1548869206-93b036288d7b?w=400&q=80",
+      "tags": ["asian", "crispy"]
+    },
+    {
+      "id": "str-003",
+      "name": "Asian Bao — With Cheese",
+      "description": "Steamed fluffy bao buns with a savoury Asian filling and melted cheese.",
+      "price": 240,
+      "category": "starters",
+      "image": "https://images.unsplash.com/photo-1563245372-f21724e3856d?w=400&q=80",
+      "tags": ["steamed", "asian", "cheese"]
+    },
+    {
+      "id": "str-004",
+      "name": "Asian Bao — Without Cheese",
+      "description": "Steamed fluffy bao buns with a classic savoury Asian vegetable filling.",
+      "price": 210,
+      "category": "starters",
+      "image": "https://images.unsplash.com/photo-1563245372-f21724e3856d?w=400&q=80",
+      "tags": ["steamed", "asian"]
+    },
+    {
+      "id": "str-005",
+      "name": "Gyoza — Chilli Cheese",
+      "description": "Pan-fried Japanese dumplings with a spicy chilli cheese filling and soy dipping sauce.",
+      "price": 230,
+      "category": "starters",
+      "image": "https://images.unsplash.com/photo-1496116218417-1a781b1c416c?w=400&q=80",
+      "tags": ["japanese", "spicy", "cheese"]
+    },
+    {
+      "id": "str-006",
+      "name": "Gyoza — Regular",
+      "description": "Pan-fried Japanese dumplings with classic vegetable filling and a ponzu dip.",
+      "price": 210,
+      "category": "starters",
+      "image": "https://images.unsplash.com/photo-1496116218417-1a781b1c416c?w=400&q=80",
+      "tags": ["japanese", "classic"]
+    },
+    {
+      "id": "str-007",
+      "name": "Wrap — Veggie",
+      "description": "A wholesome wrap stuffed with grilled seasonal vegetables, hummus, and fresh greens.",
+      "price": 190,
+      "category": "starters",
+      "image": "https://images.unsplash.com/photo-1626700051175-6818013e1d4f?w=400&q=80",
+      "tags": ["healthy", "wrap"]
+    },
+    {
+      "id": "str-008",
+      "name": "Wrap — Potato & Cheese",
+      "description": "Soft wrap with spiced potato filling, cheddar, and a tangy green chutney.",
+      "price": 200,
+      "category": "starters",
+      "image": "https://images.unsplash.com/photo-1626700051175-6818013e1d4f?w=400&q=80",
+      "tags": ["cheesy", "indian"]
+    },
+    {
+      "id": "str-009",
+      "name": "Pan-Fried Paneer Momos",
+      "description": "Crispy pan-fried momos stuffed with spiced paneer, served with fiery chilli sauce.",
+      "price": 230,
+      "category": "starters",
+      "image": "https://images.unsplash.com/photo-1585032226651-759b368d7246?w=400&q=80",
+      "tags": ["paneer", "crispy", "indian"]
+    },
+    {
+      "id": "str-010",
+      "name": "Quesadilla",
+      "description": "Golden toasted tortilla with melted cheese, sautéed peppers, corn, and fresh salsa.",
+      "price": 220,
+      "category": "starters",
+      "image": "https://images.unsplash.com/photo-1618040996337-56904b7850b9?w=400&q=80",
+      "tags": ["mexican", "cheese"]
+    },
+    {
+      "id": "str-011",
+      "name": "Accordion / Hasselback Potatoes",
+      "description": "Fan-cut potatoes roasted to golden perfection with garlic butter and herbs.",
+      "price": 200,
+      "category": "starters",
+      "image": "https://images.unsplash.com/photo-1518013431117-eb1465fa5752?w=400&q=80",
+      "tags": ["roasted", "comfort"]
+    },
+    {
+      "id": "str-012",
+      "name": "French Fries",
+      "description": "Classic crispy golden fries seasoned with sea salt and served with dips.",
+      "price": 150,
+      "category": "starters",
+      "image": "https://images.unsplash.com/photo-1573080496219-bb080dd4f877?w=400&q=80",
+      "tags": ["classic", "crispy"]
+    },
+    {
+      "id": "str-013",
+      "name": "Garlic Toast / Loaf",
+      "description": "Toasted garlic bread brushed with herb butter — add a veggie topping for extra goodness.",
+      "price": 160,
+      "category": "starters",
+      "image": "https://images.unsplash.com/photo-1549931319-a545dcf3bc73?w=400&q=80",
+      "tags": ["garlic", "baked"]
+    },
+    {
+      "id": "str-014",
+      "name": "Toastie — Veggies",
+      "description": "Grilled toasted sandwich layered with seasoned fresh vegetables.",
+      "price": 170,
+      "category": "starters",
+      "image": "https://images.unsplash.com/photo-1528736235302-52922df5c122?w=400&q=80",
+      "tags": ["grilled"]
+    },
+    {
+      "id": "str-015",
+      "name": "Toastie — Cheese & Veggies",
+      "description": "Grilled toastie with melted cheese and fresh vegetables — the perfect comfort snack.",
+      "price": 200,
+      "category": "starters",
+      "image": "https://images.unsplash.com/photo-1528736235302-52922df5c122?w=400&q=80",
+      "tags": ["grilled", "cheese"]
+    },
+    {
+      "id": "str-016",
+      "name": "Burger — Mushroom Avocado",
+      "description": "A gourmet burger with a grilled portobello mushroom patty, avocado, and sriracha mayo.",
+      "price": 280,
+      "category": "starters",
+      "image": "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=400&q=80",
+      "tags": ["gourmet", "avocado"]
+    },
+    {
+      "id": "str-017",
+      "name": "Burger — Aloo Tikki",
+      "description": "A classic desi burger with a spiced aloo tikki patty, tangy chutney, and fresh slaw.",
+      "price": 200,
+      "category": "starters",
+      "image": "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=400&q=80",
+      "tags": ["indian", "classic"]
+    },
+    {
+      "id": "str-018",
+      "name": "Sandwich — Hung Curd & Veggies",
+      "description": "Fresh sandwich with thick hung curd spread, crunchy vegetables, and herbs.",
+      "price": 180,
+      "category": "starters",
+      "image": "https://images.unsplash.com/photo-1481070414801-51fd732d7184?w=400&q=80",
+      "tags": ["fresh", "healthy"]
+    },
+    {
+      "id": "str-019",
+      "name": "Sandwich — Bombay Grill",
+      "description": "The iconic Bombay grilled sandwich with potato, veggies, chutney, and melted cheese.",
+      "price": 180,
+      "category": "starters",
+      "image": "https://images.unsplash.com/photo-1481070414801-51fd732d7184?w=400&q=80",
+      "tags": ["indian", "grilled"]
+    },
+    {
+      "id": "str-020",
+      "name": "Sandwich — Coleslaw",
+      "description": "Creamy coleslaw sandwich with crisp cabbage, carrot, and a hint of lemon.",
+      "price": 160,
+      "category": "starters",
+      "image": "https://images.unsplash.com/photo-1481070414801-51fd732d7184?w=400&q=80",
+      "tags": ["creamy", "fresh"]
+    },
+    {
+      "id": "str-021",
+      "name": "Labneh Balls with Crisps",
+      "description": "Herbed labneh cheese balls served with artisan crisps and a drizzle of olive oil.",
+      "price": 260,
+      "category": "starters",
+      "image": "https://images.unsplash.com/photo-1541014741259-de529411b96a?w=400&q=80",
+      "tags": ["middle-eastern", "gourmet"]
+    },
+    {
+      "id": "str-022",
+      "name": "Avocado Toast",
+      "description": "Smashed avocado on sourdough with chilli flakes, lemon, and microgreens.",
+      "price": 250,
+      "category": "starters",
+      "image": "https://images.unsplash.com/photo-1603046891744-56b55b5e02ad?w=400&q=80",
+      "tags": ["healthy", "avocado"]
+    },
+    {
+      "id": "str-023",
+      "name": "Sushi",
+      "description": "Freshly rolled vegetarian sushi with pickled ginger, wasabi, and soy sauce.",
+      "price": 320,
+      "category": "starters",
+      "image": "https://images.unsplash.com/photo-1617196034183-421b4040ed20?w=400&q=80",
+      "tags": ["japanese", "premium"]
+    },
+    {
+      "id": "soup-001",
+      "name": "Tomato Carrot Soup",
+      "description": "Velvety roasted tomato and carrot soup with a dash of cream and fresh basil.",
+      "price": 160,
+      "category": "soups",
+      "image": "https://images.unsplash.com/photo-1547592166-23ac45744acd?w=400&q=80",
+      "tags": ["warm", "vegan"]
+    },
+    {
+      "id": "soup-002",
+      "name": "Beetroot Carrot Tomato Soup",
+      "description": "A vibrant, earthy soup of roasted beetroot, carrot, and tomato with warming spices.",
+      "price": 170,
+      "category": "soups",
+      "image": "https://images.unsplash.com/photo-1547592166-23ac45744acd?w=400&q=80",
+      "tags": ["warm", "earthy"]
+    },
+    {
+      "id": "soup-003",
+      "name": "Palak Corn Soup",
+      "description": "A creamy, comforting soup of fresh spinach and sweet corn with a hint of garlic.",
+      "price": 160,
+      "category": "soups",
+      "image": "https://images.unsplash.com/photo-1547592166-23ac45744acd?w=400&q=80",
+      "tags": ["creamy", "iron-rich"]
+    },
+    {
+      "id": "soup-004",
+      "name": "Ema Datshi",
+      "description": "A traditional Bhutanese cheese and chilli stew — bold, warming, and utterly satisfying.",
+      "price": 200,
+      "category": "soups",
+      "image": "https://images.unsplash.com/photo-1547592166-23ac45744acd?w=400&q=80",
+      "tags": ["spicy", "cheese", "bhutanese"]
+    },
+    {
+      "id": "soup-005",
+      "name": "Mushroom Soup",
+      "description": "Rich and earthy cream of mushroom soup with thyme, garlic, and a swirl of cream.",
+      "price": 180,
+      "category": "soups",
+      "image": "https://images.unsplash.com/photo-1547592166-23ac45744acd?w=400&q=80",
+      "tags": ["creamy", "classic"]
+    },
+    {
+      "id": "main-001",
+      "name": "Thai Green Curry",
+      "description": "Fragrant coconut milk curry with Thai green paste, seasonal vegetables, and steamed rice.",
+      "price": 300,
+      "category": "mains",
+      "image": "https://images.unsplash.com/photo-1455619452474-d2be8b1e70cd?w=400&q=80",
+      "tags": ["thai", "coconut"]
+    },
+    {
+      "id": "main-002",
+      "name": "Lasagna",
+      "description": "Layers of fresh pasta, rich tomato sauce, béchamel, and bubbling mozzarella.",
+      "price": 340,
+      "category": "mains",
+      "image": "https://images.unsplash.com/photo-1574894709920-11b28e7367e3?w=400&q=80",
+      "tags": ["italian", "baked", "cheese"]
+    },
+    {
+      "id": "main-003",
+      "name": "Pad Thai Noodles",
+      "description": "Wok-fried rice noodles with tofu, bean sprouts, peanuts, and classic Pad Thai sauce.",
+      "price": 290,
+      "category": "mains",
+      "image": "https://images.unsplash.com/photo-1559314809-0d155014e29e?w=400&q=80",
+      "tags": ["thai", "noodles"]
+    },
+    {
+      "id": "main-004",
+      "name": "Pasta Aglio Olio",
+      "description": "Classic Italian pasta with garlic, olive oil, chilli flakes, and fresh parsley.",
+      "price": 270,
+      "category": "mains",
+      "image": "https://images.unsplash.com/photo-1473093295043-cdd812d0e601?w=400&q=80",
+      "tags": ["italian", "classic", "vegan"]
+    },
+    {
+      "id": "main-005",
+      "name": "Pasta Marinara",
+      "description": "Al dente pasta in a rich, slow-cooked tomato marinara sauce with fresh basil.",
+      "price": 270,
+      "category": "mains",
+      "image": "https://images.unsplash.com/photo-1473093295043-cdd812d0e601?w=400&q=80",
+      "tags": ["italian", "tomato", "vegan"]
+    },
+    {
+      "id": "main-006",
+      "name": "Pasta Béchamel (White Sauce)",
+      "description": "Creamy pasta in a silky béchamel sauce with herbs, garlic, and seasonal vegetables.",
+      "price": 280,
+      "category": "mains",
+      "image": "https://images.unsplash.com/photo-1473093295043-cdd812d0e601?w=400&q=80",
+      "tags": ["italian", "creamy", "cheese"]
+    },
+    {
+      "id": "main-007",
+      "name": "Pink Pasta (Mix Sauce)",
+      "description": "A beautiful blend of tomato and béchamel sauce for the best of both worlds.",
+      "price": 285,
+      "category": "mains",
+      "image": "https://images.unsplash.com/photo-1473093295043-cdd812d0e601?w=400&q=80",
+      "tags": ["italian", "creamy"]
+    },
+    {
+      "id": "main-008",
+      "name": "Ravioli — Pumpkin Coconut",
+      "description": "Hand-made ravioli with sweet pumpkin filling, coconut-cream sauce, and toasted seeds.",
+      "price": 360,
+      "category": "mains",
+      "image": "https://images.unsplash.com/photo-1473093295043-cdd812d0e601?w=400&q=80",
+      "tags": ["italian", "handmade", "premium"]
+    },
+    {
+      "id": "main-009",
+      "name": "Ravioli — Spinach & Cheese Marinara",
+      "description": "Spinach and ricotta ravioli in a rich marinara sauce with fresh basil.",
+      "price": 360,
+      "category": "mains",
+      "image": "https://images.unsplash.com/photo-1473093295043-cdd812d0e601?w=400&q=80",
+      "tags": ["italian", "handmade", "cheese"]
+    },
+    {
+      "id": "main-010",
+      "name": "Stir Fry — Asian Style",
+      "description": "Wok-tossed seasonal vegetables in Asian sauce, served with lentil curry and cucumber peanut salad.",
+      "price": 300,
+      "category": "mains",
+      "image": "https://images.unsplash.com/photo-1512058564366-18510be2db19?w=400&q=80",
+      "tags": ["asian", "healthy"]
+    },
+    {
+      "id": "main-011",
+      "name": "Stir Fry — Continental / Au Gratin",
+      "description": "Sautéed vegetables in herb butter, baked au gratin style with a golden cheese crust.",
+      "price": 320,
+      "category": "mains",
+      "image": "https://images.unsplash.com/photo-1512058564366-18510be2db19?w=400&q=80",
+      "tags": ["continental", "cheese", "baked"]
+    },
+    {
+      "id": "main-012",
+      "name": "Hummus Falafel with Tabouleh",
+      "description": "Crispy falafel with smooth hummus, fresh tabouleh salad, pita, and tahini sauce.",
+      "price": 320,
+      "category": "mains",
+      "image": "https://images.unsplash.com/photo-1544510807-81d5c43ca4ec?w=400&q=80",
+      "tags": ["middle-eastern", "vegan", "healthy"]
+    },
+    {
+      "id": "main-013",
+      "name": "Burrito Bowl",
+      "description": "A hearty bowl with seasoned rice, black beans, salsa, guacamole, and sour cream.",
+      "price": 290,
+      "category": "mains",
+      "image": "https://images.unsplash.com/photo-1543339308-43e59d6b73a6?w=400&q=80",
+      "tags": ["mexican", "filling"]
+    },
+    {
+      "id": "main-014",
+      "name": "Burrito Wrap",
+      "description": "A large flour tortilla wrapped around rice, beans, fresh salsa, and creamy guacamole.",
+      "price": 280,
+      "category": "mains",
+      "image": "https://images.unsplash.com/photo-1543339308-43e59d6b73a6?w=400&q=80",
+      "tags": ["mexican", "filling"]
+    },
+    {
+      "id": "main-015",
+      "name": "The Bake",
+      "description": "Our signature layered bake — seasonal vegetables, sauce, and golden cheese, slow baked to perfection.",
+      "price": 350,
+      "category": "mains",
+      "image": "https://images.unsplash.com/photo-1574894709920-11b28e7367e3?w=400&q=80",
+      "tags": ["baked", "signature", "cheese"]
+    },
+    {
+      "id": "bev-001",
+      "name": "Espresso",
+      "description": "A rich, concentrated shot of our finest single-origin espresso.",
+      "price": 80,
+      "category": "beverages",
+      "image": "https://images.unsplash.com/photo-1510591509098-f4fdc6d0ff04?w=400&q=80",
+      "tags": ["hot", "coffee"]
+    },
+    {
+      "id": "bev-002",
+      "name": "Americano / Black Coffee",
+      "description": "Smooth espresso diluted with hot water — bold and clean.",
+      "price": 100,
+      "category": "beverages",
+      "image": "https://images.unsplash.com/photo-1510591509098-f4fdc6d0ff04?w=400&q=80",
+      "tags": ["hot", "coffee"]
+    },
+    {
+      "id": "bev-003",
+      "name": "Cappuccino / Latte / Flat White",
+      "description": "Expertly crafted espresso-based drinks with silky steamed milk and latte art.",
+      "price": 140,
+      "category": "beverages",
+      "image": "https://images.unsplash.com/photo-1534778101976-62847782c213?w=400&q=80",
+      "tags": ["hot", "coffee", "milk"]
+    },
+    {
+      "id": "bev-004",
+      "name": "Vietnamese Coffee",
+      "description": "Strong drip coffee over sweetened condensed milk — rich, slow, and deeply satisfying.",
+      "price": 160,
+      "category": "beverages",
+      "image": "https://images.unsplash.com/photo-1509042239860-f550ce710b93?w=400&q=80",
+      "tags": ["hot", "coffee", "vietnamese"]
+    },
+    {
+      "id": "bev-005",
+      "name": "Orange / Mausambi Juice",
+      "description": "Freshly pressed orange or sweet lime juice — pure, natural, and refreshing.",
+      "price": 120,
+      "category": "beverages",
+      "image": "https://images.unsplash.com/photo-1506755855567-92ff770e8d00?w=400&q=80",
+      "tags": ["cold", "fresh juice"]
+    },
+    {
+      "id": "bev-006",
+      "name": "Lemonade",
+      "description": "Classic fresh lemonade with a hint of mint — the perfect summer refresher.",
+      "price": 110,
+      "category": "beverages",
+      "image": "https://images.unsplash.com/photo-1621263764928-df1444c5e859?w=400&q=80",
+      "tags": ["cold", "fresh", "refreshing"]
+    },
+    {
+      "id": "bev-007",
+      "name": "Iced Tea",
+      "description": "House-brewed chilled tea with lemon and a touch of honey.",
+      "price": 130,
+      "category": "beverages",
+      "image": "https://images.unsplash.com/photo-1556679343-c7306c1976bc?w=400&q=80",
+      "tags": ["cold", "tea"]
+    },
+    {
+      "id": "bev-008",
+      "name": "Cold Coffee",
+      "description": "Creamy chilled coffee blended with milk and a hint of vanilla.",
+      "price": 150,
+      "category": "beverages",
+      "image": "https://images.unsplash.com/photo-1461023058943-07fcbe16d735?w=400&q=80",
+      "tags": ["cold", "coffee"]
+    },
+    {
+      "id": "bev-009",
+      "name": "Iced Americano",
+      "description": "Chilled espresso over ice with cold water — smooth, refreshing, and energising.",
+      "price": 140,
+      "category": "beverages",
+      "image": "https://images.unsplash.com/photo-1461023058943-07fcbe16d735?w=400&q=80",
+      "tags": ["cold", "coffee"]
+    },
+    {
+      "id": "des-001",
+      "name": "Strawberry Sorbet",
+      "description": "A light, dairy-free strawberry sorbet bursting with fresh fruit flavour.",
+      "price": 160,
+      "category": "desserts",
+      "image": "https://images.unsplash.com/photo-1488900128323-21503983a07e?w=400&q=80",
+      "tags": ["vegan", "fruity", "light"]
+    },
+    {
+      "id": "des-002",
+      "name": "Mango / Fruit Jelly with Custard",
+      "description": "Silky fruit jelly — mango or mixed — served with a smooth, lightly spiced custard.",
+      "price": 170,
+      "category": "desserts",
+      "image": "https://images.unsplash.com/photo-1488900128323-21503983a07e?w=400&q=80",
+      "tags": ["fruity", "creamy"]
+    },
+    {
+      "id": "des-003",
+      "name": "Shortbread Cookies",
+      "description": "Buttery, melt-in-the-mouth shortbread cookies baked fresh daily.",
+      "price": 120,
+      "category": "desserts",
+      "image": "https://images.unsplash.com/photo-1499636136210-6f4ee915583e?w=400&q=80",
+      "tags": ["baked", "classic"]
+    },
+    {
+      "id": "des-004",
+      "name": "Choco-Nut Cookies",
+      "description": "Rich chocolate cookies studded with toasted walnuts and dark chocolate chips.",
+      "price": 140,
+      "category": "desserts",
+      "image": "https://images.unsplash.com/photo-1499636136210-6f4ee915583e?w=400&q=80",
+      "tags": ["chocolate", "baked"]
+    }
+  ]
+}

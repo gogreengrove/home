@@ -1,0 +1,89 @@
+{
+  "nav": {
+    "home": "Home",
+    "menu": "Menu",
+    "about": "About",
+    "cart": "Cart"
+  },
+  "hero": {
+    "badge": "🌿 100% Vegetarian",
+    "headline": "Eat Green,",
+    "headlineAccent": "Live Clean.",
+    "subtext": "Fresh, wholesome vegetarian meals crafted with intention — delivered straight to your door in Ajmer.",
+    "ctaPrimary": "Explore Menu",
+    "ctaSecondary": "Our Story"
+  },
+  "intro": {
+    "sectionLabel": "Our Philosophy",
+    "heading": "Healthy Living Shouldn't Be Hard",
+    "body": "At The Green Leaf, we believe that nourishing your body is one of the kindest things you can do for yourself. Born in the heart of Ajmer, Rajasthan, our kitchen is guided by a simple truth: real food, made with care, changes lives. Every bowl, every bite is packed with nutrients, flavour, and love — so you never have to choose between eating well and eating joyfully."
+  },
+  "benefits": {
+    "sectionLabel": "Why Green Leaf",
+    "heading": "Small Changes,",
+    "headingAccent": "Big Impact.",
+    "items": [
+      {
+        "icon": "🌾",
+        "title": "Daily Roughage & Minerals",
+        "description": "Every meal is designed to meet your daily fibre and mineral requirements naturally."
+      },
+      {
+        "icon": "🚚",
+        "title": "Healthy at Your Doorstep",
+        "description": "Fresh, nutritious food delivered straight to you — making healthy living effortlessly convenient."
+      },
+      {
+        "icon": "🥗",
+        "title": "One Meal, Lasting Change",
+        "description": "A single mindful swap in your daily diet can ripple into a transformed, energised lifestyle."
+      }
+    ]
+  },
+  "menu": {
+    "sectionLabel": "Our Menu",
+    "heading": "Made Fresh,",
+    "headingAccent": "Every Day.",
+    "searchPlaceholder": "Search dishes...",
+    "allCategories": "All",
+    "addToCart": "Add",
+    "addedToCart": "Added ✓",
+    "vegBadge": "VEG",
+    "emptySearch": "No dishes match your search.",
+    "fromPrice": "From"
+  },
+  "cart": {
+    "heading": "Your Order",
+    "emptyMessage": "Your cart is empty. Add some delicious items!",
+    "subtotal": "Subtotal",
+    "total": "Total",
+    "placeOrder": "Place Order",
+    "clearCart": "Clear Cart",
+    "remove": "✕",
+    "quantity": "Qty"
+  },
+  "checkout": {
+    "heading": "Complete Your Order",
+    "orderSummaryHeading": "Order Summary",
+    "paymentHeading": "Pay via UPI",
+    "paymentInstruction": "Scan the QR code or tap the UPI button to pay. After payment, confirm your order on WhatsApp.",
+    "upiButton": "Open UPI App",
+    "whatsappButton": "Confirm on WhatsApp",
+    "backButton": "← Back to Menu",
+    "orderIdLabel": "Order ID",
+    "totalLabel": "Amount to Pay"
+  },
+  "about": {
+    "sectionLabel": "About Us",
+    "heading": "Rooted in Ajmer,",
+    "headingAccent": "Growing Everywhere.",
+    "story": "The Green Leaf was born from a simple dream in Ajmer, Rajasthan — to make healthy, vegetarian food as easy and joyful as possible. Our founders grew up surrounded by the vibrant flavours of Rajasthani cuisine, and set out to reimagine wholesome eating for the modern lifestyle. Today, from our home at UNALOME in Ajmer, we craft every dish with seasonal produce, mindful recipes, and a deep commitment to your wellbeing. Whether you're a long-time health enthusiast or just beginning your wellness journey, we're here to make every meal a celebration of good living.",
+    "contactHeading": "Visit or Call Us",
+    "locationLabel": "Location",
+    "phoneLabel": "Phone"
+  },
+  "footer": {
+    "tagline": "Crafted with 💚 in Ajmer, Rajasthan.",
+    "copyright": "© 2025 The Green Leaf. All rights reserved."
+  }
+}

@@ -1,0 +1,449 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="The Green Leaf — Fresh, wholesome vegetarian food crafted with love in Ajmer, Rajasthan. Order online with UPI payment." />
+  <meta name="theme-color" content="#2D4A32" />
+  <title>The Green Leaf</title>
+
+  <!-- Preconnect for fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+  <!-- Favicon -->
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🌿</text></svg>" />
+
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="css/style.css" />
+
+  <!-- QR Code library (lightweight) -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js" defer></script>
+</head>
+
+<body>
+
+  <!-- ══════════════════════════════════════════════
+       APP LOADER
+  ══════════════════════════════════════════════════ -->
+  <div id="app-loader" role="status" aria-label="Loading">
+    <span class="loader-leaf">🌿</span>
+    <p class="loader-text">The Green Leaf</p>
+  </div>
+
+  <!-- ══════════════════════════════════════════════
+       MAIN CONTENT
+  ══════════════════════════════════════════════════ -->
+  <div id="main-content">
+
+    <!-- ── NAVBAR ──────────────────────────────────── -->
+    <header id="navbar" role="banner">
+      <nav class="nav-inner" aria-label="Main navigation">
+        <!-- Logo -->
+        <a href="#/home" class="nav-logo" aria-label="The Green Leaf Home" data-route="home">
+          <span class="nav-logo-icon">🌿</span>
+          <span class="nav-logo-text">
+            <span id="nav-logo-name">The Green Leaf</span>
+            <span id="nav-tagline" class="nav-logo-sub">Nourish Simply. Live Fully.</span>
+          </span>
+        </a>
+
+        <!-- Desktop links -->
+        <div class="nav-links" role="list">
+          <a href="#/home" id="nav-link-home" role="listitem" data-route="home">Home</a>
+          <a href="#/menu" id="nav-link-menu" role="listitem" data-route="menu">Menu</a>
+          <a href="#/about" id="nav-link-about" role="listitem" data-route="about">About</a>
+        </div>
+
+        <!-- Cart button -->
+        <button id="cart-toggle-btn" class="cart-btn" aria-label="Open cart">
+          🛒 <span id="nav-cart-label">Cart</span>
+          <span id="cart-count" class="cart-count" aria-live="polite">0</span>
+        </button>
+
+        <!-- Mobile hamburger -->
+        <button class="nav-hamburger" id="nav-hamburger" aria-label="Toggle menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </nav>
+    </header>
+
+    <!-- ── MOBILE SIDE DRAWER ────────────────────── -->
+    <div id="mobile-drawer-scrim" class="mobile-drawer-scrim" aria-hidden="true"></div>
+    <aside id="mobile-drawer" class="mobile-drawer" aria-label="Mobile menu" aria-hidden="true">
+      <div class="mdrawer-header">
+        <div class="mdrawer-brand">
+          <span class="mdrawer-logo">🌿</span>
+          <div>
+            <div class="mdrawer-name">The Green Leaf</div>
+            <div class="mdrawer-sub">Nourish Simply. Live Fully.</div>
+          </div>
+        </div>
+        <button id="mdrawer-close" class="mdrawer-close" aria-label="Close menu">✕</button>
+      </div>
+
+      <nav class="mdrawer-links" aria-label="Mobile navigation">
+        <a href="#/home" data-mdrawer-link data-route="home"><span class="mdrawer-ic">🏠</span><span>Home</span><span class="mdrawer-arr">›</span></a>
+        <a href="#/menu" data-mdrawer-link data-route="menu"><span class="mdrawer-ic">📖</span><span>Menu</span><span class="mdrawer-arr">›</span></a>
+        <a href="#/why" data-mdrawer-link data-route="why"><span class="mdrawer-ic">🌾</span><span>Why Green Leaf</span><span class="mdrawer-arr">›</span></a>
+        <a href="#/about" data-mdrawer-link data-route="about"><span class="mdrawer-ic">📍</span><span>About &amp; Contact</span><span class="mdrawer-arr">›</span></a>
+        <button id="mdrawer-cart" class="mdrawer-cart" type="button">
+          <span class="mdrawer-ic">🛒</span>
+          <span>Your Cart</span>
+          <span id="mdrawer-cart-count" class="mdrawer-cart-count">0</span>
+        </button>
+      </nav>
+
+      <div class="mdrawer-mode">
+        <div class="mdrawer-mode-label">How will you have it?</div>
+        <div class="mdrawer-mode-grid">
+          <button class="mdrawer-mode-btn active" data-mode="delivery"><span>🛵</span>Delivery</button>
+          <button class="mdrawer-mode-btn" data-mode="dinein"><span>🍽️</span>Dine In</button>
+          <button class="mdrawer-mode-btn" data-mode="pickup"><span>🛍️</span>Pickup</button>
+        </div>
+      </div>
+
+      <div class="mdrawer-foot">
+        <div class="mdrawer-foot-row"><span>📞</span><a href="tel:+919876543210">+91 98765 43210</a></div>
+        <div class="mdrawer-foot-row"><span>📍</span>UNALOME, Ajmer, Rajasthan</div>
+        <div class="mdrawer-foot-meta">Open today · 9 AM – 11 PM</div>
+      </div>
+    </aside>
+
+    <!-- ── HOME PAGE ────────────────────────────────── -->
+    <div class="page" data-page="home">
+    <section id="hero" aria-labelledby="hero-title-main">
+      <div class="hero-bg-pattern" aria-hidden="true"></div>
+      <div class="hero-leaves" aria-hidden="true">
+        <span class="hero-leaf">🌿</span>
+        <span class="hero-leaf">🍃</span>
+        <span class="hero-leaf">🌱</span>
+        <span class="hero-leaf">🍀</span>
+      </div>
+
+      <div class="hero-content container">
+        <div class="hero-text">
+          <div id="hero-badge" class="hero-badge">🌿 100% Vegetarian</div>
+          <h1 class="hero-title">
+            <span id="hero-title-main">Eat Green,</span>
+            <span id="hero-title-accent">Live Clean.</span>
+          </h1>
+          <p id="hero-subtitle" class="hero-subtitle">
+            Fresh, wholesome vegetarian meals crafted with intention — delivered straight to your door in Ajmer.
+          </p>
+          <div class="hero-ctas">
+            <a href="#/menu" id="hero-cta-primary" class="btn-primary" data-route="menu">Explore Menu →</a>
+            <a href="#/about" id="hero-cta-secondary" class="btn-outline" data-route="about">Our Story</a>
+          </div>
+        </div>
+        <div class="hero-visual" aria-hidden="true">
+          <div class="hero-graphic">
+            <span class="hero-graphic-inner">🥗</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-scroll-hint" aria-hidden="true">Scroll</div>
+    </section>
+
+    <!-- ── INTRO / PHILOSOPHY ───────────────────────── -->
+    <section id="intro" class="section" aria-labelledby="intro-heading">
+      <div class="container">
+        <div class="intro-inner">
+          <div class="intro-visual" aria-hidden="true">
+            <div class="intro-circle">🥬</div>
+          </div>
+          <div class="intro-copy">
+            <p id="intro-label" class="section-label">Our Philosophy</p>
+            <h2 id="intro-heading" class="section-heading">Healthy Living Shouldn't Be Hard</h2>
+            <p id="intro-body" class="intro-body fade-up">
+              At The Green Leaf, we believe that nourishing your body is one of the kindest things you can do for yourself.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    </div><!-- end home page -->
+
+    <!-- WHY PAGE -->
+    <div class="page" data-page="why">
+    <section id="benefits" class="section section-alt" aria-labelledby="benefits-heading">
+      <div class="container">
+        <p id="benefits-label" class="section-label">Why Green Leaf</p>
+        <h2 class="section-heading">
+          <span id="benefits-heading">Small Changes,</span>
+          <br><span id="benefits-heading-accent" class="section-heading" style="color:var(--clay);font-style:italic">Big Impact.</span>
+        </h2>
+        <div id="benefits-grid" class="benefits-grid" role="list">
+          <!-- Populated by ui.js -->
+        </div>
+      </div>
+    </section>
+
+    </div><!-- end why page -->
+
+    <!-- MENU PAGE -->
+    <div class="page" data-page="menu">
+    <section id="menu" class="section menu-section" aria-labelledby="menu-heading">
+      <div class="container menu-layout">
+        <aside class="menu-sidebar" aria-label="Categories">
+          <div class="menu-sidebar-head"><p class="section-label" style="margin:0">Categories</p></div>
+          <div id="category-sidebar" class="category-sidebar" role="tablist"></div>
+          <div class="menu-side-card">
+            <div class="side-card-ic">🌿</div>
+            <div>
+              <div class="side-card-t">Fresh today</div>
+              <div class="side-card-s">Made every morning in our Ajmer kitchen.</div>
+            </div>
+          </div>
+        </aside>
+        <div class="menu-main">
+        <div class="menu-header">
+          <div>
+            <p id="menu-label" class="section-label">Our Menu</p>
+            <h2 class="section-heading">
+              <span id="menu-heading">Made Fresh,</span>
+              <br><span id="menu-heading-accent" class="section-heading" style="color:var(--clay);font-style:italic">Every Day.</span>
+            </h2>
+          </div>
+          <div class="menu-search-wrap">
+            <span class="menu-search-icon" aria-hidden="true">🔍</span>
+            <input
+              type="search"
+              id="menu-search"
+              class="menu-search"
+              placeholder="Search dishes..."
+              aria-label="Search menu items"
+              autocomplete="off"
+            />
+          </div>
+        </div>
+
+        <!-- Category Tabs -->
+        <div id="category-tabs" class="category-tabs" role="tablist" aria-label="Menu categories">
+          <!-- Populated by menu.js -->
+        </div>
+
+        <!-- Menu Grid -->
+        <div id="menu-grid" class="menu-grid" role="list" aria-label="Menu items">
+          <!-- Populated by menu.js -->
+        </div>
+        </div><!-- end menu-main -->
+      </div>
+    </section>
+    </div><!-- end menu page -->
+
+    <!-- ABOUT PAGE -->
+    <div class="page" data-page="about">
+
+    <!-- ── ABOUT ─────────────────────────────────────── -->
+    <section id="about" class="section" aria-labelledby="about-heading">
+      <div class="container">
+        <div class="about-inner">
+          <div class="about-copy">
+            <p id="about-label" class="section-label">About Us</p>
+            <h2 class="section-heading">
+              <span id="about-heading">Rooted in Ajmer,</span>
+              <br><span id="about-heading-accent">Growing Everywhere.</span>
+            </h2>
+            <p id="about-story" class="about-story fade-up">
+              The Green Leaf was born from a simple dream in Ajmer, Rajasthan...
+            </p>
+
+            <div class="about-contact">
+              <h3 id="about-contact-title" class="about-contact-title">Visit or Call Us</h3>
+
+              <div class="about-contact-item">
+                <div class="contact-icon">📍</div>
+                <div>
+                  <div id="about-location-label" class="contact-label">Location</div>
+                  <div id="about-location-value" class="contact-value">UNALOME, Ajmer, Rajasthan</div>
+                  <a id="about-maps-link" href="#" target="_blank" rel="noopener noreferrer"
+                     class="contact-value" style="color:var(--clay-light);font-size:0.85rem;display:block;margin-top:0.25rem">
+                    Open in Google Maps →
+                  </a>
+                </div>
+              </div>
+
+              <div class="about-contact-item">
+                <div class="contact-icon">📞</div>
+                <div>
+                  <div id="about-phone-label" class="contact-label">Phone</div>
+                  <div id="about-phone-value" class="contact-value">+91 98765 43210</div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Map -->
+          <div class="about-map-wrap fade-up">
+            <div id="about-map" class="about-map" aria-label="Our location map">
+              <!-- Rendered by about.js -->
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    </div><!-- end about page -->
+
+    <!-- FOOTER -->
+    <footer id="footer" role="contentinfo">
+      <div class="container footer-inner">
+        <div id="footer-brand" class="footer-brand">
+          🌿 <span id="footer-brand-name">The Green Leaf</span>
+        </div>
+        <p id="footer-tagline" class="footer-tagline">Crafted with 💚 in Ajmer, Rajasthan.</p>
+        <p id="footer-copy" class="footer-copy">© 2025 The Green Leaf. All rights reserved.</p>
+      </div>
+    </footer>
+
+  </div><!-- end #main-content -->
+
+  <!-- ══════════════════════════════════════════════
+       MOBILE BOTTOM NAVIGATION BAR
+  ══════════════════════════════════════════════════ -->
+  <nav id="bottom-nav" class="bottom-nav" aria-label="Bottom navigation">
+    <a href="#/home" class="bnav-btn active" data-bnav="home" data-route="home">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m3 11 9-7 9 7v9a1 1 0 0 1-1 1h-5v-6h-6v6H4a1 1 0 0 1-1-1z"/></svg>
+      <span>Home</span>
+    </a>
+    <a href="#/menu" class="bnav-btn" data-bnav="menu" data-route="menu">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M8 6h13M8 12h13M8 18h13M3 6h.01M3 12h.01M3 18h.01"/></svg>
+      <span>Menu</span>
+    </a>
+    <button id="bnav-cart" class="bnav-fab" type="button" aria-label="Open cart">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 7h12l-1 13H7L6 7zM9 7V5a3 3 0 1 1 6 0v2"/></svg>
+      <span id="bnav-cart-count" class="bnav-cart-count">0</span>
+    </button>
+    <a href="#/about" class="bnav-btn" data-bnav="about" data-route="about">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-7.5-7-12a7 7 0 0 1 14 0c0 4.5-7 12-7 12z"/><circle cx="12" cy="9" r="2.5"/></svg>
+      <span>About</span>
+    </a>
+    <button id="bnav-menu" class="bnav-btn" type="button" aria-label="Open drawer">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="5" cy="12" r="1.5" fill="currentColor"/><circle cx="12" cy="12" r="1.5" fill="currentColor"/><circle cx="19" cy="12" r="1.5" fill="currentColor"/></svg>
+      <span>More</span>
+    </button>
+  </nav>
+
+
+  <!-- ══════════════════════════════════════════════
+       CART DRAWER
+  ══════════════════════════════════════════════════ -->
+  <div id="cart-overlay" class="cart-overlay" role="dialog" aria-modal="true" aria-label="Shopping cart" hidden></div>
+
+  <aside id="cart-drawer" role="complementary" aria-label="Cart drawer">
+    <div class="cart-header">
+      <h2 class="cart-header-title">🛒 Your Order</h2>
+      <button id="cart-close-btn" class="cart-close-btn" aria-label="Close cart">✕</button>
+    </div>
+
+    <!-- Empty state -->
+    <div id="cart-empty" class="cart-empty" style="display:none;">
+      <span class="cart-empty-icon">🛒</span>
+      <p>Your cart is empty.<br>Add some delicious items!</p>
+    </div>
+
+    <!-- Items -->
+    <div id="cart-items" class="cart-items" role="list" aria-label="Cart items">
+      <!-- Populated by cart.js -->
+    </div>
+
+    <!-- Footer -->
+    <div id="cart-footer" class="cart-footer" style="display:none;">
+      <div class="cart-totals">
+        <div class="cart-total-row">
+          <span>Subtotal</span>
+          <span id="cart-subtotal">₹0</span>
+        </div>
+        <div class="cart-total-row grand">
+          <span>Total</span>
+          <span id="cart-total">₹0</span>
+        </div>
+      </div>
+      <div class="cart-actions">
+        <button id="cart-clear-btn" class="btn-clear" aria-label="Clear cart">Clear</button>
+        <button id="cart-order-btn" class="btn-order" aria-label="Place order">Place Order →</button>
+      </div>
+    </div>
+  </aside>
+
+
+  <!-- ══════════════════════════════════════════════
+       CHECKOUT MODAL
+  ══════════════════════════════════════════════════ -->
+  <div id="checkout-overlay" role="dialog" aria-modal="true" aria-label="Checkout">
+    <div id="checkout-modal">
+      <!-- Header -->
+      <div class="checkout-header">
+        <div class="checkout-header-info">
+          <h2 class="checkout-title">Complete Your Order</h2>
+          <span id="checkout-order-id" class="checkout-order-id">Order ID: —</span>
+        </div>
+        <button id="checkout-back-btn" class="cart-close-btn" aria-label="Close checkout">✕</button>
+      </div>
+
+      <div class="checkout-body">
+        <!-- Order Summary -->
+        <div class="checkout-section">
+          <h3 class="checkout-section-title">📋 Order Summary</h3>
+          <div id="checkout-items" class="checkout-items">
+            <!-- Populated by checkout.js -->
+          </div>
+          <div class="checkout-total-box">
+            <span class="checkout-total-label">💰 Amount to Pay</span>
+            <span id="checkout-total-amount" class="checkout-total-amount">₹0</span>
+          </div>
+        </div>
+
+        <!-- UPI Payment -->
+        <div class="checkout-section">
+          <h3 class="checkout-section-title">📱 Pay via UPI</h3>
+          <div class="qr-container">
+            <div id="qr-code"></div>
+            <p class="payment-instruction">
+              Scan the QR code or tap the button below to open your UPI app.<br>
+              After payment, confirm your order on WhatsApp.
+            </p>
+          </div>
+        </div>
+
+        <!-- Actions -->
+        <div class="checkout-actions">
+          <a id="btn-upi" href="#" class="btn-upi" target="_blank" rel="noopener">
+            💳 Open UPI App
+          </a>
+          <a id="btn-whatsapp" href="#" class="btn-whatsapp" target="_blank" rel="noopener">
+            💬 Confirm on WhatsApp
+          </a>
+          <button id="checkout-back-btn-2" class="btn-back" onclick="Checkout.close()">
+            ← Back to Menu
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+
+  <!-- ══════════════════════════════════════════════
+       TOAST NOTIFICATIONS
+  ══════════════════════════════════════════════════ -->
+  <div id="toast-container" aria-live="polite" aria-atomic="true"></div>
+
+
+  <!-- ══════════════════════════════════════════════
+       SCRIPTS (order matters)
+  ══════════════════════════════════════════════════ -->
+  <script src="js/cart.js"></script>
+  <script src="js/ui.js"></script>
+  <script src="js/menu.js"></script>
+  <script src="js/checkout.js"></script>
+  <script src="js/navbar.js"></script>
+  <script src="js/app.js"></script>
+
+  <!-- Router + Mobile drawer + bottom nav wiring -->
+  <script src="js/router.js"></script>
+  <script src="js/mobile.js"></script>
+
+</body>
+</html>

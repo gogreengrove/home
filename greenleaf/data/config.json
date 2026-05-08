@@ -1,0 +1,25 @@
+{
+  "business": {
+    "name": "The Green Leaf",
+    "tagline": "Nourish Simply. Live Fully.",
+    "description": "Wholesome vegetarian food crafted with love in Ajmer, Rajasthan.",
+    "currency": "INR",
+    "currencySymbol": "₹",
+    "upiId": "greenleaf@upi",
+    "whatsappNumber": "919876543210",
+    "phone": "+91 98765 43210",
+    "email": "hello@thegreenleaf.in",
+    "address": "UNALOME, Ajmer, Rajasthan",
+    "googleMapsUrl": "https://maps.google.com/?q=UNALOME+Ajmer+Rajasthan",
+    "googleMapsEmbed": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3576.123456789!2d74.6399!3d26.4499!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2sUNALOME+Ajmer!5e0!3m2!1sen!2sin!4v1234567890",
+    "socialLinks": {
+      "instagram": "#",
+      "facebook": "#"
+    }
+  },
+  "orderSettings": {
+    "minOrderAmount": 0,
+    "deliveryNote": "Delivery available within Ajmer city limits.",
+    "paymentNote": "Please complete UPI payment and send confirmation on WhatsApp."
+  }
+}
